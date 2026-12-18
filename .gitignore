@@ -1,0 +1,23 @@
+# Altium Designer temporary, history & cache files
+History/
+__Previews/
+Project Logs for */
+*.PrjPcbStructure.bak
+*.SchDocPreview
+*.PcbDocPreview
+*.Harness
+*.LOG
+*.drc
+*.REP
+*.EXTREP
+*.WAS
+*.~$*
+
+# Duplicate export archives
+*.zip
+
+# IDE & OS artifacts
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
