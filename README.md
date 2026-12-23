@@ -41,7 +41,7 @@ USB-C-Heart-LED-PCB/
 │       └── WP7113ID.IntLib
 ├── manufacturing/                      # Placeholder for Gerbers, NC Drill & BOM
 ├── docs/
-│   └── media/                          # Placeholder for Schematic PDF, 2D layout & 3D renders
+│   └── media/                          # 3D PCB render & schematic capture
 └── .gitignore
 ```
 
@@ -56,15 +56,17 @@ Before sending this board to fabrication:
 
 ---
 
-## Visual Gallery & Exports
+## Visual Gallery
 
-> **[Placeholder — Visual & Manufacturing Assets Pending]**  
-> Export the following assets from Altium Designer and add them manually:
-> - `docs/media/schematic.pdf` — Schematic PDF export
-> - `docs/media/pcb-3d-top.png` — 3D top render showing the heart board outline and LED placement
-> - `docs/media/pcb-3d-bottom.png` — 3D bottom render
-> - `docs/media/pcb-2d-layout.png` — 2D copper & silkscreen layout view
-> - `manufacturing/` — Gerber files, NC Drill files, and exported CSV BOM
+### 3D PCB Render
+![USB-C Heart-Shaped LED PCB 3D Render](docs/media/01_cover_heart_pcb_3d_render.png)
+*3D top render of the custom heart-shaped PCB outline featuring 22 Red 617nm LEDs (`LED1`–`LED22`), central tactile pushbutton (`S1`), and 11 SMD current-limiting resistors (`R1`–`R11`).*
+
+### Schematic Capture
+![USB-C Heart LED PCB Schematic](docs/media/02_heart_pcb_usbc_led_schematic.png)
+*6-pin USB Type-C receptacle (`10164359-00011LF`) with dual 5.1kΩ CC1/CC2 pulldown resistors (`R12`/`R13`), master tactile switch (`S1`), and 11 parallel branches of two series Red LEDs limited by 68Ω SMD resistors (`R1`–`R11`).*
+
+> **Manufacturing Exports Pending:** Export Gerber files, NC Drill files, and CSV BOM into `manufacturing/` when ready for fabrication.
 
 ---
 
